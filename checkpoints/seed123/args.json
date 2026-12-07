@@ -1,0 +1,52 @@
+{
+  "seed": 123,
+  "epoch": 120,
+  "sources": [
+    "GF2",
+    "WV3"
+  ],
+  "model": {
+    "basis_mode": "sensor_prior",
+    "basis_scale": 1.0,
+    "residual_bound": 1.0,
+    "center_init_bias": 2.0,
+    "init_gamma": 0.03,
+    "gamma_min": 0.0,
+    "gamma_max": 0.08,
+    "gamma_safe": 0.03,
+    "gamma_selector_hidden": 64,
+    "gamma_selector_dropout": 0.0,
+    "unknown_gamma_mode": "mean",
+    "K": 13,
+    "Q": 256,
+    "rho": 0.75,
+    "temperature": 0.85,
+    "hidden_channels": 32,
+    "num_blocks": 2,
+    "gamma_mode": "selector_fallback",
+    "use_rank_features": true,
+    "rank_target": "uniform"
+  },
+  "training": {
+    "epochs": 120,
+    "batch_size": 64,
+    "steps_per_epoch": 500,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "balance_by": "source",
+    "val_every": 10,
+    "val_seed": 2027,
+    "train_severities": "clean,frac05_xy,frac075_xy,global1_local05,global2_local05,shift11_rot0,shift11_rot05,shift11_rot1,shift22_rot0,shift22_rot05,shift22_rot1,shift22_rot15,shift33_rot1",
+    "val_severities": "clean,global2_local05,shift33_rot1,localwarp10",
+    "lambda_clean_branch": 1.0,
+    "lambda_clean_penalty": 3.0,
+    "clean_tolerance": 0.0,
+    "tv_weight": 0.001,
+    "offset_l1_weight": 0.0001,
+    "offset_l2_weight": 0.0,
+    "gamma_l2": 0.001,
+    "lambda_clean_score": 3.0,
+    "clean_drop_tolerance": 0.05,
+    "localwarp_score_penalty": 0.5
+  }
+}

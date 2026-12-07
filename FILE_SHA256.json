@@ -1,0 +1,157 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 43,
+    "sha256": "f21a6a6cdcbdfc9de1eefa14cb35d5e449d5fb6aef8623e014b507e4e238ac67"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 115,
+    "sha256": "f6273faa1eaf23437a39ed41fe87eec5146ffe053ec362c42468a8c8a8106b40"
+  },
+  {
+    "path": "artifacts/README.md",
+    "bytes": 836,
+    "sha256": "4edbdeb6d3779d96a5d2594d779ff5de002b26b4b1f7bcb4bac5a23197bce74e"
+  },
+  {
+    "path": "artifacts/sensor_prior_basis_K13.json",
+    "bytes": 898,
+    "sha256": "f9f0239342fbc2f4e2ec07895b6d7860172be2f82a6134917b25d57c0f0cf82d"
+  },
+  {
+    "path": "artifacts/source_mixture_quantiles_Q256.npz",
+    "bytes": 9962,
+    "sha256": "35c7756ee3a7f3209699348cbd2e8fd6e715a6f40d8a72454e3d81b3c1ad94d9"
+  },
+  {
+    "path": "bphc/__init__.py",
+    "bytes": 288,
+    "sha256": "8d241cb248698521d896d347c7d0fc92726994978c75e54d9f16fafb78d3897f"
+  },
+  {
+    "path": "bphc/basis.py",
+    "bytes": 4428,
+    "sha256": "98411231d50e4ec865bf01d232db865d66ec358b9f84259abd07d109fd1468c7"
+  },
+  {
+    "path": "bphc/checkpoint.py",
+    "bytes": 5653,
+    "sha256": "78e9e2f9a2047b88fdaaaed7ed3cd5f3c5a2304663e5e431a36d97690618d81c"
+  },
+  {
+    "path": "bphc/gain_selector.py",
+    "bytes": 10343,
+    "sha256": "c77ab7bc596325f3d516d063f3e0a0cda1cf256cfe9ced9ff4118a9151af5bb2"
+  },
+  {
+    "path": "bphc/inference.py",
+    "bytes": 1620,
+    "sha256": "e1847a5da4380e226b4503a90af817bedf0e64862f2c39c11cf8892b90cc597d"
+  },
+  {
+    "path": "bphc/io.py",
+    "bytes": 1781,
+    "sha256": "002d1c49e0264c56b7f882eba692e60d114553593dffc828120ed6a437f7afe7"
+  },
+  {
+    "path": "bphc/metrics.py",
+    "bytes": 2234,
+    "sha256": "7c23bfc98c783ad178ef6d6086afa91b9fb9ce39e4bd03c6976eb6babdab2e4e"
+  },
+  {
+    "path": "bphc/model.py",
+    "bytes": 18848,
+    "sha256": "30a2044f098ee08770d57618a59bc1a1fb6d5f74e49dad006859fea0c5b274a5"
+  },
+  {
+    "path": "bphc/rank_features.py",
+    "bytes": 6945,
+    "sha256": "735c462fbc5e67e57f120bbace6f471a78c55e53fd55d79c2cce0f2354c31e2a"
+  },
+  {
+    "path": "checkpoints/seed123/args.json",
+    "bytes": 1391,
+    "sha256": "d9761d0d3c3814ecf15e0a83d5b20d2a5675f929faad7667ded356f7f13b10e3"
+  },
+  {
+    "path": "checkpoints/seed123/best.pth",
+    "bytes": 336042,
+    "sha256": "df5db0eb30356fb5f2413c14aa28c4dc783179e49508082d2abbd1475bb600d3"
+  },
+  {
+    "path": "checkpoints/seed456/args.json",
+    "bytes": 1391,
+    "sha256": "8ecc665d987df5870621d5829281df4adb3ae12147a543af1508ec98d55a34d6"
+  },
+  {
+    "path": "checkpoints/seed456/best.pth",
+    "bytes": 336042,
+    "sha256": "aa76efcc641caafdb11bf590cfb1c94ed6317f91cf102a899aebe7bb95d5d219"
+  },
+  {
+    "path": "checkpoints/seed789/args.json",
+    "bytes": 1391,
+    "sha256": "b7d7c2ac9aa89c26c9cccd2823eeab852b024a7a5cd4cc71ed6420727be96399"
+  },
+  {
+    "path": "checkpoints/seed789/best.pth",
+    "bytes": 336042,
+    "sha256": "0eba62d2fd1744534e7ac952c55869d8efc2ab5be09c60b8cb23e599987003ed"
+  },
+  {
+    "path": "configs/reported.json",
+    "bytes": 489,
+    "sha256": "d872a3af83010877be8320cd17c3002b4bc275f51aaf70bc1dcd94ded96716e3"
+  },
+  {
+    "path": "docs/README.md",
+    "bytes": 134,
+    "sha256": "943032818377a8e039324277fd5a1eefb7581044eb21793964506bc84c883df2"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1083,
+    "sha256": "a1503aeda27c03b950fa1db9c545d5eece0872931ce7fbb04aeacfd79d79619a"
+  },
+  {
+    "path": "MANIFEST.md",
+    "bytes": 1128,
+    "sha256": "8e8ac84c48bb60de985dea50e1e173f8f431fac49ad882c90fd210edd386c384"
+  },
+  {
+    "path": "README.md",
+    "bytes": 7394,
+    "sha256": "8a91fd3cc1e3da3b89936e707cb86293e6fe64155518222f2d0e2dbdee5e31be"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 64,
+    "sha256": "568481942ce96f50787da95689e15084da58e949229bd724cfa6f0ab6ae8dc8e"
+  },
+  {
+    "path": "scripts/evaluate_h5.py",
+    "bytes": 6621,
+    "sha256": "13835557cc3e9af738a7790fe296c12c745a9468c7e322939709effdb33bc95e"
+  },
+  {
+    "path": "scripts/infer_npz.py",
+    "bytes": 2581,
+    "sha256": "3527a091ec8891b792a138fae41e60c729324acfb8fc84d7579d1b58841f2ff3"
+  },
+  {
+    "path": "scripts/make_example.py",
+    "bytes": 1363,
+    "sha256": "11846231d8c298df2f14ad39b5cc33a92d1e0250f3a5f5978fe4f4ff2f91883a"
+  },
+  {
+    "path": "tests/smoke_test.py",
+    "bytes": 4035,
+    "sha256": "bc0546794c028d7f743760f917eaab475c0c2fafafd07bd7a48aff397315b684"
+  },
+  {
+    "path": "tools/fit_source_quantiles.py",
+    "bytes": 4912,
+    "sha256": "cf37dbaf87b8659260b989719756fcf528604761cd109010526285ed11eb5f12"
+  }
+]

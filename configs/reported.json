@@ -1,0 +1,22 @@
+{
+  "basis_mode": "sensor_prior",
+  "basis_scale": 1.0,
+  "residual_bound": 1.0,
+  "center_init_bias": 2.0,
+  "init_gamma": 0.03,
+  "gamma_min": 0.0,
+  "gamma_max": 0.08,
+  "gamma_safe": 0.03,
+  "gamma_selector_hidden": 64,
+  "gamma_selector_dropout": 0.0,
+  "unknown_gamma_mode": "mean",
+  "K": 13,
+  "Q": 256,
+  "rho": 0.75,
+  "temperature": 0.85,
+  "hidden_channels": 32,
+  "num_blocks": 2,
+  "gamma_mode": "selector_fallback",
+  "use_rank_features": true,
+  "rank_target": "uniform"
+}
